@@ -6977,3 +6977,152 @@ html.reveal-ready [data-reveal].is-revealed {
     height: 42px !important;
   }
 }
+
+/* --- BLOQUE EDITORIAL DE DESCRIPCIÓN COMPLETA DE LA PROPIEDAD --- */
+.property-ad-narrative {
+  margin-top: 2.25rem;
+  background: linear-gradient(155deg, rgba(13, 25, 19, 0.96) 0%, rgba(8, 15, 11, 0.98) 100%);
+  border: 1px solid rgba(200, 169, 107, 0.34);
+  border-radius: 22px;
+  padding: 2.25rem 2.5rem;
+  box-shadow: 0 22px 46px -14px rgba(0, 0, 0, 0.55);
+  position: relative;
+}
+
+.property-ad-narrative-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(200, 169, 107, 0.22);
+}
+
+.property-ad-narrative-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(200, 169, 107, 0.12);
+  border: 1px solid rgba(200, 169, 107, 0.42);
+  color: #E8CFA0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.property-ad-narrative-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.38rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin: 0.65rem 0 0;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+}
+
+.property-ad-narrative-code {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #A7BBB0;
+  letter-spacing: 0.03em;
+}
+
+.property-ad-narrative-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  color: #DCE7E0;
+  font-size: 0.99rem;
+  line-height: 1.78;
+}
+
+.property-ad-narrative-body p {
+  margin: 0;
+  color: #DCE7E0;
+}
+
+.property-ad-narrative-body strong {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.property-ad-highlights {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem 2rem;
+  margin-top: 1.65rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(200, 169, 107, 0.22);
+}
+
+.property-ad-group-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #E8CFA0;
+  margin: 0 0 0.85rem;
+}
+
+.property-ad-bullets {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem 1rem;
+}
+
+.property-ad-bullets.is-single-col {
+  grid-template-columns: 1fr;
+}
+
+.property-ad-bullets li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+  line-height: 1.48;
+  color: #D2DFD7;
+}
+
+.property-ad-bullets li::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: #C8A96B;
+  margin-top: 0.45rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .property-ad-highlights {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .property-ad-narrative {
+    padding: 1.5rem 1.2rem;
+    border-radius: 18px;
+  }
+  .property-ad-narrative-title {
+    font-size: 1.16rem;
+  }
+  .property-ad-narrative-body {
+    font-size: 0.94rem;
+    line-height: 1.7;
+  }
+  .property-ad-bullets {
+    grid-template-columns: 1fr;
+  }
+}

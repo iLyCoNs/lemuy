@@ -719,7 +719,7 @@ const propertiesData = {
     tag: "Cabaña & Vertiente",
     location: "Isla Lemuy • Cordillera & Mar",
     title: "Parcela de 5.200 m² en Isla Lemuy",
-    description: "5.200 m² con cabaña renovada, vertiente mayor de agua natural, bosque nativo y vista despejada al mar interior y la cordillera nevada. Camino asfaltado hasta 100 m de la cabaña.",
+    description: "5.200 m² con cabaña renovada frente al mar, vertiente mayor de agua natural, bosque nativo y vista despejada al mar interior y la cordillera nevada. Camino asfaltado hasta 100 m de la cabaña.",
     videoSrc: "https://github.com/iLyCoNs/lemuy/releases/download/videos/LEMUY_PROPIEDAD.mp4",
     poster: "images/posters/parcela_16_9.jpg",
     hasGallery: true,
@@ -732,7 +732,7 @@ const propertiesData = {
       {
         url: "images/parcela5200/02_cabana_living_panoramico.jpg",
         thumb: "images/parcela5200/02_cabana_living_panoramico.jpg",
-        caption: "2. Cabaña renovada: living luminoso con vista frontal al mar"
+        caption: "2. Cabaña renovada frente al mar: living luminoso panorámico"
       },
       {
         url: "images/parcela5200/03_cabana_estufa_sala.jpg",
@@ -792,13 +792,13 @@ const propertiesData = {
     ],
     specs: [
       { label: "Superficie", val: "5.200 m² (0,52 ha)" },
-      { label: "Edificación", val: "Cabaña Renovada" },
+      { label: "Edificación", val: "Cabaña Renovada Frente al Mar" },
       { label: "Agua Natural", val: "Vertiente Mayor Viabilizada" },
       { label: "Acceso", val: "Asfalto hasta 100 m" }
     ],
     benefits: [
       "Vista despejada al mar interior de Chiloé y a la cordillera nevada.",
-      "Cabaña renovada y camino asfaltado hasta solo 100 m del acceso.",
+      "Cabaña renovada frente al mar y camino asfaltado hasta solo 100 m del acceso.",
       "Gestión directa y confidencial con el propietario."
     ],
     whatsappMsg: "Hola, me interesa la Parcela de 5.200 m2 en Isla Lemuy. Quisiera solicitar más información técnica y coordinar una visita."
@@ -988,7 +988,7 @@ const propertiesData = {
     tag: "Orillas Río Toltén • UF 7.770",
     location: "Orillas Río Toltén • Villarrica",
     title: "Departamento Vista Río, Lago & Volcán",
-    description: "Exclusivo departamento en 5° piso en Condominio La Rivera, a orillas del río Toltén, con vista panorámica al río, lago y volcán Villarrica. 113 m² totales, terraza cerrada en cristal, muelle privado y piscina.",
+    description: "Exclusivo departamento en 5° piso en Condominio La Ribera, a orillas del río Toltén, con vista panorámica al río, lago y volcán Villarrica. 113 m² totales, terraza cerrada en cristal, muelle privado y piscina.",
     videoSrc: "https://github.com/iLyCoNs/lemuy/releases/download/videos/VILLARRICA.CLIENTE.mp4",
     poster: "images/posters/villarrica_clip_01.jpg",
     hasGallery: true,
@@ -1075,7 +1075,7 @@ const propertiesData = {
       "Muelle náutico privado para embarcaciones y deportes acuáticos a pasos.",
       "Condominio de primer nivel con conserjería 24/7, piscina, quincho y áreas verdes."
     ],
-    whatsappMsg: "Hola, me interesa el departamento en Condominio La Rivera, Villarrica (UF 7.770). Quisiera más antecedentes y coordinar una visita."
+    whatsappMsg: "Hola, me interesa el departamento en Condominio La Ribera, Villarrica (UF 7.770). Quisiera más antecedentes y coordinar una visita."
   }
 };
 
