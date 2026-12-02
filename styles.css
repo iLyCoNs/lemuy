@@ -7216,43 +7216,31 @@ html.reveal-ready [data-reveal].is-revealed {
   overflow: hidden;
   flex-shrink: 0;
   text-decoration: none;
-  border: 1px solid rgba(255, 255, 255, 0.24);
-  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s ease, border-color 0.22s ease;
-}
-
-.social-icon-btn.is-facebook {
-  background: linear-gradient(155deg, #2b8dff 0%, #1877F2 56%, #0b5bd3 100%);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), 0 4px 12px rgba(24, 119, 242, 0.32);
+  background: linear-gradient(155deg, rgba(20, 38, 29, 0.96) 0%, rgba(10, 20, 15, 0.98) 100%);
+  border: 1px solid rgba(200, 169, 107, 0.42);
+  color: #E8CFA0;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 4px 12px rgba(0, 0, 0, 0.35);
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), background 0.22s ease, color 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
 }
 
 .social-icon-btn.is-facebook svg {
-  width: 100%;
-  height: 100%;
+  width: 58%;
+  height: 58%;
   display: block;
 }
 
-.social-icon-btn.is-instagram {
-  background: radial-gradient(circle at 28% 105%, #fdf497 0%, #fdf497 5%, #fd5949 44%, #d6249f 62%, #285AEB 95%);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.36), 0 4px 12px rgba(214, 36, 159, 0.32);
-}
-
 .social-icon-btn.is-instagram svg {
-  width: 66%;
-  height: 66%;
+  width: 62%;
+  height: 62%;
   display: block;
 }
 
 .social-icon-btn:hover {
   transform: translateY(-2px);
-  border-color: rgba(255, 255, 255, 0.55);
-}
-
-.social-icon-btn.is-facebook:hover {
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 6px 18px rgba(24, 119, 242, 0.55);
-}
-
-.social-icon-btn.is-instagram:hover {
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 6px 18px rgba(214, 36, 159, 0.55);
+  background: linear-gradient(155deg, #d7bc82 0%, #C8A96B 100%);
+  border-color: #F4E4BE;
+  color: #070B09;
+  box-shadow: 0 6px 18px rgba(200, 169, 107, 0.38);
 }
 
 .footer-content {
@@ -7326,20 +7314,18 @@ html.reveal-ready [data-reveal].is-revealed {
   border-radius: 9px;
 }
 
-.footer-social-pill.is-facebook:hover {
+.footer-social-pill:hover {
   transform: translateY(-2px);
-  background: rgba(24, 119, 242, 0.14);
-  border-color: rgba(43, 141, 255, 0.65);
-  box-shadow: 0 8px 20px rgba(24, 119, 242, 0.22);
+  background: rgba(200, 169, 107, 0.14);
+  border-color: rgba(232, 207, 160, 0.7);
+  box-shadow: 0 8px 22px rgba(200, 169, 107, 0.2);
   color: #FFFFFF;
 }
 
-.footer-social-pill.is-instagram:hover {
-  transform: translateY(-2px);
-  background: rgba(214, 36, 159, 0.14);
-  border-color: rgba(253, 89, 73, 0.65);
-  box-shadow: 0 8px 20px rgba(214, 36, 159, 0.22);
-  color: #FFFFFF;
+.footer-social-pill:hover .social-icon-btn {
+  background: linear-gradient(155deg, #d7bc82 0%, #C8A96B 100%);
+  border-color: #F4E4BE;
+  color: #070B09;
 }
 
 .drawer-social-row {
