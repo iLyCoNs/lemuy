@@ -6,9 +6,9 @@
  */
 
 // ==========================================================================
-// CONFIGURACIÓN DE CONTACTO (Fácilmente modificable cuando el cliente entregue su número)
+// CONFIGURACIÓN DE CONTACTO OFICIAL (WhatsApp Directo del Propietario)
 // ==========================================================================
-const CONFIG_WHATSAPP_PHONE = ""; // Escribir aquí el número real del propietario (ej: "56912345678"). Si está vacío, abre WhatsApp para seleccionar destinatario.
+const CONFIG_WHATSAPP_PHONE = "56997194001"; // Número oficial del propietario (+56 9 9719 4001)
 
 function getWhatsAppUrl(text) {
   const encoded = encodeURIComponent(text);
