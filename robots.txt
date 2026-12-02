@@ -1,12 +1,18 @@
-# robots.txt para Remanso Natural | Parcelas en Isla Lemuy, Chiloé y Villarrica
+# robots.txt para Remanso Natural | Parcelas en Isla Lemuy, Puqueldón, Chiloé y Villarrica
 User-agent: *
 Allow: /
 
-# Rastreadores de Motores de Inteligencia Artificial (GEO - Generative Engine Optimization)
+# Rastreadores de Buscadores y Motores de Inteligencia Artificial (SEO + GEO / LLMO)
 User-agent: Googlebot
 Allow: /
 
+User-agent: Googlebot-Image
+Allow: /
+
 User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: GPTBot
@@ -21,11 +27,18 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
 User-agent: Applebot-Extended
 Allow: /
 
 User-agent: Bingbot
 Allow: /
 
+# Guía estructurada para asistentes IA: https://remansonatural.cl/llms.txt
 # Sitemap Oficial
 Sitemap: https://remansonatural.cl/sitemap.xml

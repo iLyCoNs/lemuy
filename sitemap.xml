@@ -8,52 +8,268 @@
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://remansonatural.cl/images/posters/hero_lemuy.jpg</image:loc>
-      <image:title>Remanso Natural | Parcelas en Isla Lemuy, Chiloé y Villarrica</image:title>
-      <image:caption>Venta directa de parcelas exclusivas con rol propio en Chiloé y departamento a orillas del río Toltén en Villarrica</image:caption>
+      <image:title>Remanso Natural | Compra de Parcelas en Isla Lemuy, Puqueldón, Chiloé y Villarrica</image:title>
+      <image:caption>Venta directa sin comisión de parcelas con rol propio en Chiloé y departamento a orillas del río Toltén en Villarrica</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/parcela5200/01_vista_aerea_parcela_bahia.jpg</image:loc>
+      <image:title>Parcela de 5.200 m² en Isla Lemuy, Puqueldón, Chiloé</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/fundo5ha/01_casa_principal_loma.jpg</image:loc>
+      <image:title>Parcela de 5 Hectáreas en Isla Lemuy con Casa, Bodegas y APR</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/taucolon/01_bahia_playa.jpg</image:loc>
+      <image:title>Parcela Costera 15,93 Has con Playa en Isla Taucolón, Chiloé</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/villarrica/01_vista_panoramica_rio_lago_volcan.jpg</image:loc>
+      <image:title>Departamento Condominio La Ribera en Villarrica Vista Río Toltén, Lago y Volcán</image:title>
     </image:image>
   </url>
+
   <url>
     <loc>https://remansonatural.cl/parcela-5000m2.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.95</priority>
     <image:image>
       <image:loc>https://remansonatural.cl/images/parcela5200/01_vista_aerea_parcela_bahia.jpg</image:loc>
-      <image:title>Parcela de 5.200 m² en Isla Lemuy con Cabaña Renovada Frente al Mar</image:title>
-      <image:caption>Parcela de 5.200 m² con cabaña renovada frente al mar, vertiente mayor y vista a la cordillera nevada en Isla Lemuy, Chiloé</image:caption>
+      <image:title>Vista aérea Parcela de 5.200 m² en Puqueldón, Isla Lemuy, Chiloé</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/parcela5200/02_cabana_living_panoramico.jpg</image:loc>
+      <image:title>Cabaña renovada frente al mar en Isla Lemuy — living panorámico</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/parcela5200/03_cabana_estufa_sala.jpg</image:loc>
+      <image:title>Interior cabaña frente al mar con estufa a leña en Puqueldón</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/parcela5200/04_cabana_acceso_mar.jpg</image:loc>
+      <image:title>Acceso acristalado de la cabaña frente al canal de Isla Lemuy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/parcela5200/05_cabana_cocina_comedor.jpg</image:loc>
+      <image:title>Cocina comedor con vista al mar en Parcela de 5.200 m² Isla Lemuy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/parcela5200/06_cabana_bano_renovado.jpg</image:loc>
+      <image:title>Baño completo renovado de la cabaña en Isla Lemuy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/parcela5200/07_ventana_bahia_barcos.jpg</image:loc>
+      <image:title>Vista al mar interior desde cabaña en Puqueldón, Chiloé</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/parcela5200/08_jardin_arcoiris_mar.jpg</image:loc>
+      <image:title>Jardín y vista al mar en parcela Isla Lemuy, Chiloé</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/parcela5200/09_pradera_arboles_nativos.jpg</image:loc>
+      <image:title>Pradera y bosque nativo de canelos y arrayanes en Isla Lemuy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/parcela5200/10_bodega_kayaks_botes.jpg</image:loc>
+      <image:title>Bodega náutica para kayaks y botes en Isla Lemuy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/parcela5200/11_cordillera_nevada_skorpios.jpg</image:loc>
+      <image:title>Vista a la cordillera nevada y canal interior desde Puqueldón</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/parcela5200/12_doble_volcan_veleros.jpg</image:loc>
+      <image:title>Volcanes nevados y mar interior frente a parcela en Isla Lemuy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/parcela5200/13_velero_cordillera_nevada.jpg</image:loc>
+      <image:title>Navegación en canal interior frente a cordillera nevada, Chiloé</image:title>
     </image:image>
   </url>
+
   <url>
     <loc>https://remansonatural.cl/fundo-5-hectareas.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.95</priority>
     <image:image>
       <image:loc>https://remansonatural.cl/images/fundo5ha/01_casa_principal_loma.jpg</image:loc>
-      <image:title>Parcela de 5 Hectáreas en Isla Lemuy con Casa, 2 Bodegas y APR</image:title>
-      <image:caption>Parcela de 5 hectáreas en Isla Lemuy con casa habitación, 2 bodegas, Agua Potable Rural (APR), praderas y bosque silvestre</image:caption>
+      <image:title>Casa habitación en Parcela de 5 Hectáreas en Isla Lemuy, Puqueldón, Chiloé</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/fundo5ha/02_casa_bodega_mar_volcanes.jpg</image:loc>
+      <image:title>Casa, bodegas y vista al mar y volcanes en Isla Lemuy, Chiloé</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/fundo5ha/03_bodega_praderas_ovejas.jpg</image:loc>
+      <image:title>Bodega y praderas limpias en Parcela de 5 Hectáreas Puqueldón</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/fundo5ha/04_vista_aerea_playa_bosque.jpg</image:loc>
+      <image:title>Vista aérea de bosque nativo y mar en Isla Lemuy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/fundo5ha/05_volcanes_nevados_mar.jpg</image:loc>
+      <image:title>Volcanes nevados y canal interior desde terreno 5 hectáreas Lemuy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/fundo5ha/06_borde_costero_atardecer.jpg</image:loc>
+      <image:title>Borde costero y atardecer en Isla Lemuy, Chiloé</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/fundo5ha/07_playa_piedrecilla_costa.jpg</image:loc>
+      <image:title>Costa chilota cercana al predio de 5 hectáreas en Puqueldón</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/fundo5ha/08_bosque_nalcas_orilla.jpg</image:loc>
+      <image:title>Bosque nativo con nalcas y vegetación chilota en Isla Lemuy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/fundo5ha/09_sendero_tranquera_mar.jpg</image:loc>
+      <image:title>Sendero hacia el mar en parcela de 5 hectáreas Isla Lemuy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/fundo5ha/10_porton_salida_playa.jpg</image:loc>
+      <image:title>Acceso y pradera arbolada de las 5 hectáreas en Puqueldón, Chiloé</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/fundo5ha/11_arrayanes_nativos_playa.jpg</image:loc>
+      <image:title>Arrayanes nativos mirando al mar en Isla Lemuy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/fundo5ha/12_pradera_arboleda_luz.jpg</image:loc>
+      <image:title>Extensas praderas limpias en Parcela de 5 Hectáreas Puqueldón, Chiloé</image:title>
     </image:image>
   </url>
+
   <url>
     <loc>https://remansonatural.cl/fundo-taucolon-15ha.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.95</priority>
     <image:image>
       <image:loc>https://remansonatural.cl/images/taucolon/01_bahia_playa.jpg</image:loc>
-      <image:title>Parcela Costera 15,93 Has en Isla Taucolón con 410m de Playa</image:title>
-      <image:caption>Predio de 15,93 hectáreas con 410 metros de playa en Isla Taucolón, archipiélago de las Chauques, Chiloé</image:caption>
+      <image:title>Parcela Costera 15,93 Has con 410m de Playa en Isla Taucolón, Chiloé</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/taucolon/02_orilla_410m.jpg</image:loc>
+      <image:title>410 metros de playa continua de piedrecilla en Isla Taucolón</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/taucolon/03_playa_bosque.jpg</image:loc>
+      <image:title>Bosque nativo llegando a la playa en Archipiélago de las Chauques, Chiloé</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/taucolon/04_anfiteatro_canales.jpg</image:loc>
+      <image:title>Topografía en anfiteatro natural frente a canales en Isla Taucolón</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/taucolon/05_praderas_limpias.jpg</image:loc>
+      <image:title>Praderas despejadas de la parcela 15,93 hectáreas en Quemchi, Chiloé</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/taucolon/06_vista_chauques.jpg</image:loc>
+      <image:title>Vista panorámica a islas Chauques desde Isla Taucolón</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/taucolon/07_islas_mechuque_anihue.jpg</image:loc>
+      <image:title>Vista hacia islas Mechuque y Añihué desde parcela Taucolón</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/taucolon/08_sendero_bosque_nativo.jpg</image:loc>
+      <image:title>Sendero en bosque nativo silvestre en Isla Taucolón, Chiloé</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/taucolon/09_vertientes_entorno.jpg</image:loc>
+      <image:title>Vertientes de agua natural en Isla Taucolón, Chiloé</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/taucolon/10_archipielago_chauques_altura.jpg</image:loc>
+      <image:title>Vista aérea de Isla Taucolón y archipiélago de las Chauques</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/taucolon/11_pradera_flores_islas.jpg</image:loc>
+      <image:title>Praderas costeras en parcela de 15,93 hectáreas Isla Taucolón</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/taucolon/12_bahia_lanchas_atardecer.jpg</image:loc>
+      <image:title>Bahía protegida frente a la parcela en Isla Taucolón, Chiloé</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/taucolon/13_playa_continua_piedrecilla.jpg</image:loc>
+      <image:title>Playa de piedrecilla en terreno en venta en Quemchi, Chiloé</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/taucolon/14_vista_mar_bosque_ladera.jpg</image:loc>
+      <image:title>Ladera arbolada con vista al mar en Isla Taucolón</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/taucolon/15_sendero_nalcas_bahia.jpg</image:loc>
+      <image:title>Vegetación de nalcas frente a la bahía en Isla Taucolón, Chiloé</image:title>
     </image:image>
   </url>
+
   <url>
     <loc>https://remansonatural.cl/departamento-villarrica.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.95</priority>
     <image:image>
       <image:loc>https://remansonatural.cl/images/villarrica/01_vista_panoramica_rio_lago_volcan.jpg</image:loc>
-      <image:title>Departamento en Condominio La Ribera, Villarrica • Vista Río, Lago y Volcán</image:title>
-      <image:caption>Departamento de 113 m² a orillas del río Toltén en Villarrica con vista al río, lago y volcán Villarrica</image:caption>
+      <image:title>Departamento en Condominio La Ribera Villarrica — Vista Río Toltén, Lago y Volcán</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/villarrica/02_terraza_abierta_volcan_rio.jpg</image:loc>
+      <image:title>Terraza abierta con vista al río Toltén y volcán Villarrica</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/villarrica/03_terraza_cristal_lumon_atardecer.jpg</image:loc>
+      <image:title>Terraza panorámica cerrada en cristal Lumon, Condominio La Ribera</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/villarrica/04_terraza_cerrada_descanso.jpg</image:loc>
+      <image:title>Estar de terraza acristalada en departamento Villarrica</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/villarrica/05_vista_terraza_lumon_lago.jpg</image:loc>
+      <image:title>Vista al lago Villarrica desde terraza Condominio La Ribera</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/villarrica/06_vista_lago_volcan_despejado.jpg</image:loc>
+      <image:title>Vista despejada al lago y volcán Villarrica desde 5° piso</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/villarrica/07_volcan_villarrica_fumarola.jpg</image:loc>
+      <image:title>Vista directa al Volcán Villarrica desde departamento en venta</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/villarrica/08_vista_panoramica_entorno.jpg</image:loc>
+      <image:title>Entorno natural del río Toltén en Condominio La Ribera, Villarrica</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/villarrica/09_living_comedor_amoblado.jpg</image:loc>
+      <image:title>Living comedor luminoso del departamento en Villarrica (113 m²)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/villarrica/10_living_comedor_perspectiva.jpg</image:loc>
+      <image:title>Comedor y sala en departamento Condominio La Ribera, Villarrica</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/villarrica/11_living_estar_amoblado.jpg</image:loc>
+      <image:title>Sala de estar amoblada con vista al lago Villarrica</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/villarrica/12_dormitorio_principal_suite.jpg</image:loc>
+      <image:title>Dormitorio principal en suite de departamento Villarrica UF 7.770</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/villarrica/13_bano_suite_walkin_closet.jpg</image:loc>
+      <image:title>Baño en suite y walk-in closet departamento Condominio La Ribera</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/villarrica/14_plano_distribucion_97m2.png</image:loc>
+      <image:title>Plano de distribución departamento 113 m² totales Condominio La Ribera Villarrica</image:title>
     </image:image>
   </url>
 </urlset>
