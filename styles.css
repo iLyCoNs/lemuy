@@ -170,46 +170,59 @@ section {
   z-index: 1;
 }
 
-/* Alternancia elegante: Verde Bosque Oscuro (#0B1510) */
+/* Alternancia editorial fluida sin biseles ni líneas duras entre secciones */
 .properties-section,
 .why-lemuy-section,
 #especificaciones,
 #ubicacion,
 .section-alt-bg {
-  background-color: #0B1510 !important;
-  box-shadow: inset 0 22px 36px -16px rgba(0, 0, 0, 0.72),
-              inset 0 -22px 36px -16px rgba(0, 0, 0, 0.72);
-  border-top: 1px solid rgba(200, 169, 107, 0.22);
-  border-bottom: 1px solid rgba(200, 169, 107, 0.22);
+  background: linear-gradient(180deg, #070B09 0%, #0B1510 10%, #0B1510 90%, #070B09 100%) !important;
+  box-shadow: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
 }
 
-/* Alternancia elegante: Negro Obsidiana Profundo (#070B09) */
+/* Lienzo Obsidian Profundo (#070B09) completamente continuo */
 .secure-process-section,
 .faq-section,
 .contact-section,
 #entorno,
 .weather-widget-section {
-  background-color: #070B09 !important;
+  background: #070B09 !important;
+  box-shadow: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
   position: relative;
 }
 
-/* Sombra gradiente profunda en sección audiovisual oscura */
+/* Transición fluida en sección audiovisual oscura */
 .video-showcase-section {
-  background: linear-gradient(180deg, #060908 0%, #0C1812 50%, #070C0A 100%) !important;
-  box-shadow: inset 0 24px 40px -15px rgba(0, 0, 0, 0.7),
-              inset 0 -24px 40px -15px rgba(0, 0, 0, 0.7);
-  border-top: 1px solid rgba(200, 169, 107, 0.3);
-  border-bottom: 1px solid rgba(200, 169, 107, 0.3);
+  background: linear-gradient(180deg, #070B09 0%, #0C1812 12%, #0C1812 88%, #070B09 100%) !important;
+  box-shadow: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
   z-index: 2;
 }
 
-/* Sombra gradiente superior en Footer Austral */
+/* Footer Austral integrado sin bisel superior duro */
 .main-footer {
-  box-shadow: inset 0 22px 35px -14px rgba(0, 0, 0, 0.8),
-              0 -10px 25px rgba(0, 0, 0, 0.35);
-  border-top: 1.5px solid rgba(200, 169, 107, 0.32);
+  background: linear-gradient(180deg, #070B09 0%, #050907 100%) !important;
+  box-shadow: none !important;
+  border-top: none !important;
   position: relative;
   z-index: 2;
+}
+
+.main-footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(82%, 1120px);
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(200, 169, 107, 0.24) 50%, transparent 100%);
+  pointer-events: none;
 }
 
 .text-center { text-align: center; }
@@ -1024,9 +1037,10 @@ section {
   width: 100%;
   height: 100%;
   background: linear-gradient(180deg, 
-    rgba(13, 26, 20, 0.7) 0%, 
-    rgba(13, 26, 20, 0.45) 50%, 
-    rgba(13, 26, 20, 0.95) 100%
+    rgba(7, 11, 9, 0.68) 0%, 
+    rgba(11, 21, 16, 0.42) 48%, 
+    rgba(7, 11, 9, 0.88) 84%,
+    #070B09 100%
   );
   z-index: 2;
 }
@@ -2155,7 +2169,6 @@ section {
    Fondo Arena Clara con Contraste Óptimo, Textos Nítidos y Tarjetas de Lujo
    ========================================================================== */
 .why-lemuy-section {
-  background-color: #0B1510 !important;
   color: #EBF0EC;
   position: relative;
 }
@@ -3081,10 +3094,9 @@ body.video-modal-active .floating-whatsapp-btn {
    FOOTER
    ========================================================================== */
 .main-footer {
-  background: var(--color-primary-dark);
+  background: linear-gradient(180deg, #070B09 0%, #050907 100%);
   color: #aebfb2;
   padding: 4.5rem 0 2.5rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .footer-grid {
@@ -4409,9 +4421,10 @@ body.video-modal-active .floating-whatsapp-btn {
    ========================================================================== */
 
 .video-showcase-section {
-  background: linear-gradient(180deg, #060A08 0%, #0B1510 50%, #070B09 100%) !important;
-  border-top: 1px solid rgba(200, 169, 107, 0.28) !important;
-  border-bottom: 1px solid rgba(200, 169, 107, 0.28) !important;
+  background: linear-gradient(180deg, #070B09 0%, #0C1812 12%, #0C1812 88%, #070B09 100%) !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
   color: #ffffff !important;
   position: relative;
   overflow: hidden;
@@ -4422,13 +4435,13 @@ body.video-modal-active .floating-whatsapp-btn {
 .video-showcase-section::before {
   content: '';
   position: absolute;
-  top: 0;
+  top: 28px;
   left: 50%;
   transform: translateX(-50%);
   width: 1000px;
   max-width: 100%;
-  height: 380px;
-  background: radial-gradient(ellipse at 50% 0%, rgba(200, 169, 107, 0.14) 0%, rgba(19, 36, 27, 0.35) 50%, transparent 80%);
+  height: 360px;
+  background: radial-gradient(ellipse at 50% 24%, rgba(200, 169, 107, 0.11) 0%, rgba(19, 36, 27, 0.25) 48%, transparent 76%);
   pointer-events: none;
   z-index: 0;
 }
@@ -4987,10 +5000,11 @@ body.video-modal-active .floating-whatsapp-btn {
    GALERÍA CINEMÁTICA EN MOVIMIENTO (FILAS PARALELAS PARCELA 5 HECTÁREAS)
    ========================================================================== */
 .owner-marquee-section {
-  background: linear-gradient(180deg, #060b08 0%, #0b1610 52%, #070c09 100%);
+  background: linear-gradient(180deg, #070B09 0%, #0B1610 12%, #0B1610 88%, #070B09 100%);
   color: #ffffff;
-  border-top: 1px solid rgba(200, 169, 107, 0.25);
-  border-bottom: 1px solid rgba(200, 169, 107, 0.25);
+  border-top: none;
+  border-bottom: none;
+  box-shadow: none;
   overflow: hidden;
   padding: 4.5rem 0 5rem;
 }
@@ -5484,14 +5498,28 @@ body.video-modal-active .floating-whatsapp-btn {
 
 .property-hero-section {
   position: relative;
+  background-color: #070B09;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  padding: 10rem 0 5rem;
+  padding: 10rem 0 5.5rem;
   min-height: 60vh;
   display: flex;
   align-items: center;
-  border-bottom: 1px solid rgba(207, 168, 89, 0.2);
+  overflow: hidden;
+  border-bottom: none !important;
+}
+
+.property-hero-section::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 170px;
+  background: linear-gradient(180deg, rgba(7, 11, 9, 0) 0%, rgba(7, 11, 9, 0.56) 44%, rgba(7, 11, 9, 0.92) 78%, #070B09 100%);
+  pointer-events: none;
+  z-index: 1;
 }
 
 .property-hero-content {
@@ -6041,7 +6069,10 @@ body.video-modal-active .floating-whatsapp-btn {
     padding: 1.6rem 1.25rem;
   }
   .property-hero-section {
-    padding: 7.5rem 0 3.5rem;
+    padding: 7.5rem 0 4.25rem;
+  }
+  .property-hero-section::after {
+    height: 120px;
   }
   .property-specs-grid {
     gap: 0.8rem 0.6rem;
@@ -6080,15 +6111,18 @@ body.video-modal-active .floating-whatsapp-btn {
 /* --- SECCIÓN MAESTRA UNIFICADA: ATRIBUTOS & ESPECIFICACIONES (NITIDEZ TOTAL SIN 3D) --- */
 .taucolon-master-section,
 .master-attr-section {
-  background-color: #0B1510 !important;
+  background: linear-gradient(180deg, #070B09 0%, #0B1510 10%, #0B1510 90%, #070B09 100%) !important;
+  box-shadow: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
   position: relative;
 }
 
 .master-attr-section.is-marfil-canvas {
-  background-color: #070B09 !important;
-  box-shadow: none;
-  border-top: 1px solid rgba(200, 169, 107, 0.22);
-  border-bottom: none;
+  background: #070B09 !important;
+  box-shadow: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
 }
 
 /* Barra Esculpida de Resumen Técnico Interactivo (Dossier KPI Ribbon) */
