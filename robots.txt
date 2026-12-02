@@ -1,4 +1,4 @@
-# robots.txt para Santuario Lemuy | Refugios de Lemuy & Chiloé
+# robots.txt para Remanso Natural | Parcelas en Isla Lemuy, Chiloé y Villarrica
 User-agent: *
 Allow: /
 
@@ -27,5 +27,5 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-# Sitemap Index
-Sitemap: https://ilycons.github.io/lemuy/sitemap.xml
+# Sitemap Oficial
+Sitemap: https://remansonatural.cl/sitemap.xml
