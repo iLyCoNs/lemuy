@@ -2442,17 +2442,31 @@ section {
 .btn-route-maps {
   background: #1a73e8 !important;
   color: #ffffff !important;
-  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
   font-weight: 700 !important;
-  padding: 0.55rem 1.15rem !important;
+  padding: 0 1.05rem 0 0.5rem !important;
   border-radius: var(--radius-full) !important;
   font-size: 0.825rem !important;
+  height: 40px !important;
+  min-height: 40px;
   display: inline-flex !important;
   align-items: center !important;
-  gap: 0.45rem !important;
+  gap: 0.5rem !important;
   text-decoration: none !important;
   transition: all var(--transition-fast) !important;
   box-shadow: 0 4px 14px rgba(26, 115, 232, 0.35);
+}
+
+.route-icon-chip {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.22);
 }
 
 .btn-route-maps:hover {
@@ -2464,14 +2478,16 @@ section {
 .btn-route-waze {
   background: #33ccff !important;
   color: #0b1d28 !important;
-  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+  border: 1px solid rgba(255, 255, 255, 0.38) !important;
   font-weight: 800 !important;
-  padding: 0.55rem 1.15rem !important;
+  padding: 0 1.08rem 0 0.72rem !important;
   border-radius: var(--radius-full) !important;
   font-size: 0.825rem !important;
+  height: 40px !important;
+  min-height: 40px;
   display: inline-flex !important;
   align-items: center !important;
-  gap: 0.45rem !important;
+  gap: 0.48rem !important;
   text-decoration: none !important;
   transition: all var(--transition-fast) !important;
   box-shadow: 0 4px 14px rgba(51, 204, 255, 0.3);
@@ -2481,6 +2497,14 @@ section {
   background: #1ab8f0 !important;
   transform: translateY(-2px);
   box-shadow: 0 6px 18px rgba(51, 204, 255, 0.5);
+}
+
+.map-actions .btn-sm {
+  height: 40px !important;
+  min-height: 40px !important;
+  padding: 0 1.05rem !important;
+  font-size: 0.825rem !important;
+  border-radius: var(--radius-full) !important;
 }
 
 .map-iframe-container {
