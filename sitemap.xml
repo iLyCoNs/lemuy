@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://remansonatural.cl/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <video:video>
+      <video:thumbnail_loc>https://remansonatural.cl/images/posters/hero_lemuy.jpg</video:thumbnail_loc>
+      <video:title>Remanso Natural • Parcelas en Isla Lemuy, Puqueldón y Chiloé en 4K</video:title>
+      <video:description>Vuelo aéreo sobre parcelas con rol propio en Isla Lemuy, Puqueldón, Chiloé y vista a la cordillera nevada.</video:description>
+      <video:content_loc>https://github.com/iLyCoNs/lemuy/releases/download/videos/LEMUY_HORIZONTAL_FINAL.mp4</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/UyUsmi38UsI</video:player_loc>
+    </video:video>
     <image:image>
       <image:loc>https://remansonatural.cl/images/posters/hero_lemuy.jpg</image:loc>
       <image:title>Remanso Natural | Compra de Parcelas en Isla Lemuy, Puqueldón, Chiloé y Villarrica</image:title>
@@ -34,6 +42,12 @@
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <video:video>
+      <video:thumbnail_loc>https://remansonatural.cl/images/posters/parcela_16_9.jpg</video:thumbnail_loc>
+      <video:title>Parcela 5.200 m² Isla Lemuy, Puqueldón, Chiloé • Cabaña Frente al Mar</video:title>
+      <video:description>Vuelo aéreo 4K sobre parcela de 5.200 m² con cabaña renovada frente al mar, vertiente mayor y vista a la cordillera nevada.</video:description>
+      <video:content_loc>https://github.com/iLyCoNs/lemuy/releases/download/videos/LEMUY_PROPIEDAD.mp4</video:content_loc>
+    </video:video>
     <image:image>
       <image:loc>https://remansonatural.cl/images/parcela5200/01_vista_aerea_parcela_bahia.jpg</image:loc>
       <image:title>Vista aérea Parcela de 5.200 m² en Puqueldón, Isla Lemuy, Chiloé</image:title>
@@ -93,6 +107,12 @@
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <video:video>
+      <video:thumbnail_loc>https://remansonatural.cl/images/posters/fundo5ha_16_9.jpg</video:thumbnail_loc>
+      <video:title>Parcela 5 Hectáreas Isla Lemuy, Puqueldón • Casa, Bodegas y APR</video:title>
+      <video:description>Recorrido aéreo 4K de parcela de 5 hectáreas en Puqueldón, Isla Lemuy, con casa habitación, 2 bodegas, APR y bosque nativo.</video:description>
+      <video:content_loc>https://github.com/iLyCoNs/lemuy/releases/download/videos/LEMUY_HORIZONTAL_FINAL.mp4</video:content_loc>
+    </video:video>
     <image:image>
       <image:loc>https://remansonatural.cl/images/fundo5ha/01_casa_principal_loma.jpg</image:loc>
       <image:title>Casa habitación en Parcela de 5 Hectáreas en Isla Lemuy, Puqueldón, Chiloé</image:title>
@@ -148,6 +168,12 @@
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <video:video>
+      <video:thumbnail_loc>https://remansonatural.cl/images/posters/taucolon_clip_01.jpg</video:thumbnail_loc>
+      <video:title>Parcela Isla Taucolón 15,93 Has con 410m de Playa • Quemchi, Chiloé</video:title>
+      <video:description>Vuelo aéreo sobre 15,93 hectáreas con 410 metros de playa en Isla Taucolón, archipiélago de las Chauques, Chiloé.</video:description>
+      <video:content_loc>https://github.com/iLyCoNs/lemuy/releases/download/videos/video.taucolon.mp4</video:content_loc>
+    </video:video>
     <image:image>
       <image:loc>https://remansonatural.cl/images/taucolon/01_bahia_playa.jpg</image:loc>
       <image:title>Parcela Costera 15,93 Has con 410m de Playa en Isla Taucolón, Chiloé</image:title>
@@ -215,6 +241,12 @@
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <video:video>
+      <video:thumbnail_loc>https://remansonatural.cl/images/posters/villarrica_clip_01.jpg</video:thumbnail_loc>
+      <video:title>Depto. Condominio La Ribera Villarrica • Río Toltén, Lago y Volcán</video:title>
+      <video:description>Vista panorámica desde el departamento de 113 m² en Condominio La Ribera frente al río Toltén, lago y volcán Villarrica.</video:description>
+      <video:content_loc>https://github.com/iLyCoNs/lemuy/releases/download/videos/VILLARRICA.CLIENTE.mp4</video:content_loc>
+    </video:video>
     <image:image>
       <image:loc>https://remansonatural.cl/images/villarrica/01_vista_panoramica_rio_lago_volcan.jpg</image:loc>
       <image:title>Departamento en Condominio La Ribera Villarrica — Vista Río Toltén, Lago y Volcán</image:title>
