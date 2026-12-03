@@ -304,4 +304,15 @@
       <image:title>Plano de distribución departamento 113 m² totales Condominio La Ribera Villarrica</image:title>
     </image:image>
   </url>
+
+  <url>
+    <loc>https://remansonatural.cl/guia-comprar-parcela-chiloe-rol-propio.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/posters/hero_lemuy.jpg</image:loc>
+      <image:title>Guía para Comprar Parcela en Chiloé, Isla Lemuy y Puqueldón con Rol Propio</image:title>
+    </image:image>
+  </url>
 </urlset>

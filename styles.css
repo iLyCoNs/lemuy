@@ -7473,3 +7473,166 @@ html.reveal-ready [data-reveal].is-revealed {
     height: 32px !important;
   }
 }
+
+/* ==========================================================================
+   SIMULADOR DE AHORRO DIRECTO (0% COMISIÓN VS. CORRETAJE TRADICIONAL)
+   ========================================================================== */
+.savings-sim-card {
+  margin: 0 auto 2.5rem;
+  background: linear-gradient(155deg, rgba(11, 22, 16, 0.96) 0%, rgba(7, 11, 9, 0.98) 100%);
+  border: 1px solid rgba(232, 207, 160, 0.24);
+  border-radius: 18px;
+  padding: 1.75rem 2rem;
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.36);
+}
+
+.savings-sim-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-bottom: 1.35rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(232, 207, 160, 0.14);
+}
+
+.savings-sim-header h3 {
+  font-family: var(--font-formal);
+  font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+  color: #ffffff;
+  margin: 0.35rem 0 0.25rem;
+}
+
+.savings-sim-sub {
+  color: #b7cbbf;
+  font-size: 0.92rem;
+  margin: 0;
+}
+
+.savings-sim-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1.25fr;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.savings-sim-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.95rem;
+}
+
+.savings-sim-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.savings-sim-field.is-full {
+  grid-column: 1 / -1;
+}
+
+.savings-sim-field label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #E8CFA0;
+  font-weight: 700;
+}
+
+.savings-sim-field select,
+.savings-sim-field input {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(232, 207, 160, 0.22);
+  border-radius: 10px;
+  padding: 0.68rem 0.85rem;
+  color: #ffffff;
+  font-size: 0.94rem;
+  font-family: inherit;
+}
+
+.savings-sim-field select option {
+  background: #0B1510;
+  color: #ffffff;
+}
+
+.savings-sim-outputs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.9rem;
+  align-content: start;
+}
+
+.savings-kpi {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 0.95rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.savings-kpi.is-highlight {
+  background: rgba(232, 207, 160, 0.08);
+  border-color: rgba(232, 207, 160, 0.38);
+}
+
+.savings-kpi-label {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #b7cbbf;
+  font-weight: 600;
+}
+
+.savings-kpi-value {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.25;
+}
+
+.savings-kpi.is-highlight .savings-kpi-value {
+  color: #E8CFA0;
+}
+
+.savings-kpi-note {
+  font-size: 0.78rem;
+  color: #9cb1a2;
+}
+
+.savings-sim-cta-row {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.9rem;
+  margin-top: 0.25rem;
+}
+
+.savings-sim-disclaimer {
+  font-size: 0.78rem;
+  color: #9cb1a2;
+  margin: 0;
+  flex: 1 1 260px;
+}
+
+@media (max-width: 960px) {
+  .savings-sim-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .savings-sim-card {
+    padding: 1.25rem 1rem;
+  }
+  .savings-sim-controls,
+  .savings-sim-outputs {
+    grid-template-columns: 1fr;
+  }
+}

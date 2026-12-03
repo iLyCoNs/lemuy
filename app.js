@@ -2038,3 +2038,68 @@ function initPortfolioExplorer() {
     });
   }
 }
+
+/* ==========================================================================
+   15. SIMULADOR PATRIMONIAL: COMPRA DIRECTA (0% COMISIÓN) VS CORRETAJE
+   ========================================================================== */
+function initDirectSavingsSimulator() {
+  const propSelect = document.getElementById('simPropiedad');
+  const ufInput = document.getElementById('simMontoUF');
+  const ufRateInput = document.getElementById('simValorUF');
+  const pieSelect = document.getElementById('simPiePct');
+  const outSaving = document.getElementById('simOutAhorro');
+  const outSavingSub = document.getElementById('simOutAhorroUF');
+  const outTotalCLP = document.getElementById('simOutTotalCLP');
+  const outPie = document.getElementById('simOutPie');
+  const outPieSub = document.getElementById('simOutFinanciable');
+  const ctaBtn = document.getElementById('simWhatsappBtn');
+
+  if (!propSelect || !ufInput || !ufRateInput || !pieSelect) return;
+
+  const formatCLP = (val) => '$' + Math.round(val).toLocaleString('es-CL') + ' CLP';
+
+  const recalculate = () => {
+    const ufAmount = Math.max(0, parseFloat(ufInput.value) || 0);
+    const ufRate = Math.max(1000, parseFloat(ufRateInput.value) || 38500);
+    const piePct = Math.max(0, Math.min(100, parseFloat(pieSelect.value) || 20));
+
+    const totalCLP = ufAmount * ufRate;
+    const brokerSavingUF = ufAmount * 0.0238; // 2% + IVA (19%) tradicional
+    const brokerSavingCLP = totalCLP * 0.0238;
+    const pieCLP = totalCLP * (piePct / 100);
+    const financedCLP = totalCLP - pieCLP;
+
+    if (outSaving) outSaving.textContent = formatCLP(brokerSavingCLP);
+    if (outSavingSub) outSavingSub.textContent = `Ahorro aprox. ${brokerSavingUF.toFixed(1)} UF (0% comisión)`;
+    if (outTotalCLP) outTotalCLP.textContent = formatCLP(totalCLP);
+    if (outPie) outPie.textContent = `${piePct}% (${formatCLP(pieCLP)})`;
+    if (outPieSub) {
+      outPieSub.textContent = piePct >= 100
+        ? 'Pago contado Vale Vista en Notaría'
+        : `Saldo / Hipotecable: ${formatCLP(financedCLP)}`;
+    }
+
+    if (ctaBtn) {
+      const selectedLabel = propSelect.options[propSelect.selectedIndex]?.text || 'Propiedad Remanso Natural';
+      const msg = `Hola, utilicé el simulador de Remanso Natural para "${selectedLabel}" (${ufAmount.toLocaleString('es-CL')} UF, pie ${piePct}%). Quiero consultar antecedentes y ahorrar el 2% + IVA tratando directo con el dueño.`;
+      ctaBtn.href = getWhatsAppUrl(msg);
+    }
+  };
+
+  propSelect.addEventListener('change', () => {
+    const presetUF = parseFloat(propSelect.value);
+    if (!Number.isNaN(presetUF) && presetUF > 0) {
+      ufInput.value = presetUF;
+    }
+    recalculate();
+  });
+
+  [ufInput, ufRateInput, pieSelect].forEach((el) => {
+    el.addEventListener('input', recalculate);
+    el.addEventListener('change', recalculate);
+  });
+
+  recalculate();
+}
+
+document.addEventListener('DOMContentLoaded', initDirectSavingsSimulator);

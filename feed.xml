@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Remanso Natural | Propiedades en Venta Directa en Chiloé y Villarrica</title>
+    <link>https://remansonatural.cl/</link>
+    <description>Portafolio oficial de venta directa sin comisión de corretaje: parcelas con Rol Propio SII en Puqueldón, Isla Lemuy e Isla Taucolón (Chiloé) y departamento en Condominio La Ribera, Villarrica. Teléfono y WhatsApp directo: +56 9 9719 4001.</description>
+    <language>es-CL</language>
+    <lastBuildDate>Thu, 03 Dec 2026 17:10:00 -0300</lastBuildDate>
+    <atom:link href="https://remansonatural.cl/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Parcela de 5.200 m² en Isla Lemuy, Puqueldón, Chiloé — Cabaña Renovada Frente al Mar</title>
+      <link>https://remansonatural.cl/parcela-5000m2.html</link>
+      <guid isPermaLink="true">https://remansonatural.cl/parcela-5000m2.html</guid>
+      <pubDate>Thu, 03 Dec 2026 17:10:00 -0300</pubDate>
+      <description>Parcela de 5.200 m² en Puqueldón, Isla Lemuy, Chiloé, con cabaña renovada frente al mar, vertiente mayor viabilizada, asfalto a 100 m y vista a la cordillera nevada. Rol propio y venta directa sin comisión (+56 9 9719 4001).</description>
+      <enclosure url="https://remansonatural.cl/images/posters/parcela_16_9.jpg" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>Parcela de 5 Hectáreas en Isla Lemuy, Puqueldón, Chiloé — Casa, 2 Bodegas y APR</title>
+      <link>https://remansonatural.cl/fundo-5-hectareas.html</link>
+      <guid isPermaLink="true">https://remansonatural.cl/fundo-5-hectareas.html</guid>
+      <pubDate>Thu, 03 Dec 2026 17:10:00 -0300</pubDate>
+      <description>Terreno de 50.000 m² en Puqueldón, Isla Lemuy, Chiloé, con casa habitación, 2 bodegas, Agua Potable Rural (APR) activo, praderas limpias y bosque silvestre con Rol Propio SAG y CBR (+56 9 9719 4001).</description>
+      <enclosure url="https://remansonatural.cl/images/posters/fundo5ha_16_9.jpg" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>Parcela Costera 15,93 Has con 410m de Playa en Isla Taucolón, Quemchi, Chiloé — UF 8.900</title>
+      <link>https://remansonatural.cl/fundo-taucolon-15ha.html</link>
+      <guid isPermaLink="true">https://remansonatural.cl/fundo-taucolon-15ha.html</guid>
+      <pubDate>Thu, 03 Dec 2026 17:10:00 -0300</pubDate>
+      <description>Predio de 15,93 hectáreas con 410 metros de playa de piedrecilla en Isla Taucolón, archipiélago de las Chauques, Chiloé. Vertientes, tendido eléctrico y Rol Propio a UF 8.900 directo dueño (+56 9 9719 4001).</description>
+      <enclosure url="https://remansonatural.cl/images/taucolon/01_bahia_playa.jpg" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>Departamento Condominio La Ribera en Villarrica — Orillas Río Toltén, Lago y Volcán (UF 7.770)</title>
+      <link>https://remansonatural.cl/departamento-villarrica.html</link>
+      <guid isPermaLink="true">https://remansonatural.cl/departamento-villarrica.html</guid>
+      <pubDate>Thu, 03 Dec 2026 17:10:00 -0300</pubDate>
+      <description>Departamento de 113 m² (3D+2B) en Condominio / Parque La Ribera a orillas del río Toltén en Villarrica, terraza en cristal Lumon, muelle privado y vista al volcán Villarrica. UF 7.770 (+56 9 9719 4001).</description>
+      <enclosure url="https://remansonatural.cl/images/villarrica/01_vista_panoramica_rio_lago_volcan.jpg" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>Guía Legal para Comprar Parcela en Chiloé e Isla Lemuy con Rol Propio (Dueño Directo)</title>
+      <link>https://remansonatural.cl/guia-comprar-parcela-chiloe-rol-propio.html</link>
+      <guid isPermaLink="true">https://remansonatural.cl/guia-comprar-parcela-chiloe-rol-propio.html</guid>
+      <pubDate>Thu, 03 Dec 2026 17:10:00 -0300</pubDate>
+      <description>Checklist legal SII, SAG DL 3516, CBR Castro, agua APR/vertiente y ahorro del 2% + IVA comprando parcelas directo con el propietario en Chiloé.</description>
+      <enclosure url="https://remansonatural.cl/images/posters/hero_lemuy.jpg" type="image/jpeg" length="0"/>
+    </item>
+  </channel>
+</rss>

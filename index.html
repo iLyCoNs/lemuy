@@ -13,6 +13,7 @@
   <link rel="alternate" hreflang="es-CL" href="https://remansonatural.cl/">
   <link rel="alternate" hreflang="x-default" href="https://remansonatural.cl/">
   <link rel="alternate" type="text/plain" title="Remanso Natural LLMs Guide" href="https://remansonatural.cl/llms.txt">
+  <link rel="alternate" type="application/rss+xml" title="Remanso Natural — Propiedades y Guías" href="https://remansonatural.cl/feed.xml">
   <link rel="preload" as="image" href="images/posters/hero_lemuy.jpg" fetchpriority="high">
   <link rel="dns-prefetch" href="https://github.com">
   <link rel="icon" type="image/svg+xml" href="images/remanso-natural-crest.svg?v=34.0">
@@ -300,7 +301,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   
   <!-- Hoja de Estilos con Cache Buster -->
-  <link rel="stylesheet" href="styles.css?v=45.0">
+  <link rel="stylesheet" href="styles.css?v=46.0">
 
   <!-- Estilos Críticos Responsivos Móviles (Garantía sin caché) -->
   <style>
@@ -779,6 +780,7 @@
     </div>
   </div>
 
+  <main id="contenido-principal">
   <!-- Hero Section con Video Aéreo de Fondo -->
   <section class="hero-section">
     <div class="hero-video-bg-wrap">
@@ -981,6 +983,68 @@
                 </tr>
               </tbody>
             </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Código Útil Pionero: Simulador Patrimonial Compra Directa (0% Comisión) -->
+      <div class="savings-sim-card" id="simulador-ahorro" aria-label="Simulador de ahorro por compra directa sin comisión">
+        <div class="savings-sim-header">
+          <div>
+            <div class="eyebrow-badge">Herramienta Exclusiva • Ahorro Directo</div>
+            <h3>Simulador de Ahorro Directo (0% Comisión vs. Corredoras)</h3>
+            <p class="savings-sim-sub">Calcule cuánto ahorra al tratar directo con el dueño (sin 2% + IVA de corretaje) y estime su pie en propiedades hipotecables con Rol Propio.</p>
+          </div>
+          <a href="guia-comprar-parcela-chiloe-rol-propio.html" class="btn btn-outline btn-sm" style="white-space: nowrap;">Guía Legal Compra en Chiloé &rarr;</a>
+        </div>
+        <div class="savings-sim-grid">
+          <div class="savings-sim-controls">
+            <div class="savings-sim-field is-full">
+              <label for="simPropiedad">Propiedad / Referencia</label>
+              <select id="simPropiedad">
+                <option value="8900">Parcela 15,93 Has Playa • Isla Taucolón (UF 8.900)</option>
+                <option value="7770">Depto. Condominio La Ribera • Villarrica (UF 7.770)</option>
+                <option value="0">Monto Referencial en UF (ej. Parcelas Isla Lemuy)</option>
+              </select>
+            </div>
+            <div class="savings-sim-field">
+              <label for="simMontoUF">Monto en UF</label>
+              <input type="number" id="simMontoUF" value="8900" min="100" step="10">
+            </div>
+            <div class="savings-sim-field">
+              <label for="simValorUF">Valor UF Referencial (CLP)</label>
+              <input type="number" id="simValorUF" value="38500" min="10000" step="100">
+            </div>
+            <div class="savings-sim-field is-full">
+              <label for="simPiePct">Modalidad de Financiamiento Estimada</label>
+              <select id="simPiePct">
+                <option value="20">20% Pie + 80% Crédito Hipotecario (Rol Propio SII)</option>
+                <option value="30">30% Pie + 70% Crédito Hipotecario</option>
+                <option value="50">50% Pie + 50% Financiamiento</option>
+                <option value="100">100% Contado (Vale Vista Notarial contra CBR)</option>
+              </select>
+            </div>
+          </div>
+          <div class="savings-sim-outputs">
+            <div class="savings-kpi is-highlight">
+              <span class="savings-kpi-label">Ahorro en Corretaje</span>
+              <span class="savings-kpi-value" id="simOutAhorro">$8.155.070 CLP</span>
+              <span class="savings-kpi-note" id="simOutAhorroUF">Ahorro aprox. 211.8 UF (0% comisión)</span>
+            </div>
+            <div class="savings-kpi">
+              <span class="savings-kpi-label">Equivalente Total</span>
+              <span class="savings-kpi-value" id="simOutTotalCLP">$342.650.000 CLP</span>
+              <span class="savings-kpi-note">Según valor UF ingresado</span>
+            </div>
+            <div class="savings-kpi">
+              <span class="savings-kpi-label">Pie Estimado</span>
+              <span class="savings-kpi-value" id="simOutPie">20% ($68.530.000 CLP)</span>
+              <span class="savings-kpi-note" id="simOutFinanciable">Saldo / Hipotecable: $274.120.000 CLP</span>
+            </div>
+            <div class="savings-sim-cta-row">
+              <p class="savings-sim-disclaimer">*Cálculo referencial basado en comisión estándar de mercado (2% + IVA = 2,38%). Valores en Lemuy se acuerdan directo con el propietario.</p>
+              <a id="simWhatsappBtn" href="https://wa.me/56997194001?text=Hola,%20deseo%20consultar%20directo%20sin%20comisi%C3%B3n." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">Enviar Simulación al Dueño</a>
+            </div>
           </div>
         </div>
       </div>
@@ -1485,6 +1549,8 @@
     </div>
   </section>
 
+  </main>
+
   <!-- Pie de Página -->
   <footer class="main-footer">
     <div class="container">
@@ -1528,6 +1594,7 @@
             <li><a href="fundo-5-hectareas.html">Parcela 5 Hectáreas Isla Lemuy (Chiloé)</a></li>
             <li><a href="fundo-taucolon-15ha.html">Parcela 15,93 Has Playa Isla Taucolón</a></li>
             <li><a href="departamento-villarrica.html">Depto. Condominio La Ribera Villarrica</a></li>
+            <li><a href="guia-comprar-parcela-chiloe-rol-propio.html">Guía Legal Comprar en Chiloé (Rol Propio)</a></li>
             <li><a href="#propiedades">Portafolio de Propiedades</a></li>
             <li><a href="#isla-lemuy">Por qué Isla Lemuy</a></li>
             <li><a href="#preguntas">Preguntas Frecuentes</a></li>
@@ -1635,6 +1702,6 @@
   </div>
 
   <!-- Scripts -->
-  <script src="app.js?v=41.0" defer></script>
+  <script src="app.js?v=42.0" defer></script>
 </body>
 </html>

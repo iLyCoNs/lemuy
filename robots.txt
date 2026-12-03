@@ -40,5 +40,7 @@ User-agent: Bingbot
 Allow: /
 
 # Guía estructurada para asistentes IA: https://remansonatural.cl/llms.txt
+# Guía extendida IA: https://remansonatural.cl/llms-full.txt
+# Feed RSS Oficial: https://remansonatural.cl/feed.xml
 # Sitemap Oficial
 Sitemap: https://remansonatural.cl/sitemap.xml
