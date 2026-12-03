@@ -794,17 +794,18 @@ const propertiesData = {
       { label: "Superficie", val: "5.200 m² (0,52 ha)" },
       { label: "Edificación", val: "Cabaña Renovada Frente al Mar" },
       { label: "Agua Natural", val: "Vertiente Mayor Viabilizada" },
-      { label: "Acceso", val: "Asfalto hasta 100 m" }
+      { label: "Acceso", val: "Asfalto hasta 100 m" },
+      { label: "Precio Directo", val: "UF 2.900" }
     ],
     benefits: [
       "Vista despejada al mar interior de Chiloé y a la cordillera nevada.",
       "Cabaña renovada frente al mar y camino asfaltado hasta solo 100 m del acceso.",
-      "Gestión directa y confidencial con el propietario."
+      "Precio directo dueño UF 2.900 (0% comisión)."
     ],
-    whatsappMsg: "Hola, me interesa la Parcela de 5.200 m2 en Isla Lemuy. Quisiera solicitar más información técnica y coordinar una visita."
+    whatsappMsg: "Hola, me interesa la Parcela de 5.200 m2 en Isla Lemuy (UF 2.900). Quisiera solicitar más información técnica y coordinar una visita."
   },
   fundo5ha: {
-    tag: "Casa + 2 Bodegas • APR",
+    tag: "Casa + 2 Bodegas • UF 7.900",
     location: "Isla Lemuy • Sector Panorámico",
     title: "Parcela de 5 Hectáreas (50.000 m²)",
     description: "Parcela de 50.000 m² con casa habitación, 2 bodegas, Agua Potable Rural (APR) operativa, vertiente natural (sin viabilizar), praderas limpias y bosque nativo silvestre.",
@@ -877,14 +878,15 @@ const propertiesData = {
       { label: "Superficie", val: "50.000 m² (5,0 ha)" },
       { label: "Infraestructura", val: "Casa + 2 Bodegas" },
       { label: "Agua", val: "APR Activo (Vertiente s/viabilizar)" },
-      { label: "Estatus Legal", val: "Rol Propio y Títulos al Día" }
+      { label: "Estatus Legal", val: "Rol Propio y Títulos al Día" },
+      { label: "Precio Directo", val: "UF 7.900" }
     ],
     benefits: [
       "Casa habitación y 2 bodegas instaladas sobre praderas limpias.",
       "Red de Agua Potable Rural (APR) en servicio y vertiente natural por habilitar.",
-      "Atención privada y coordinación directa sin intermediarios."
+      "Precio directo dueño UF 7.900 (0% comisión)."
     ],
-    whatsappMsg: "Hola, me interesa la Parcela de 5 Hectáreas en Isla Lemuy. Deseo conocer planos, estatus de títulos y coordinar una visita."
+    whatsappMsg: "Hola, me interesa la Parcela de 5 Hectáreas en Isla Lemuy (UF 7.900). Deseo conocer planos, estatus de títulos y coordinar una visita."
   },
   fundo17ha: {
     tag: "Borde Costero • UF 8.900",
