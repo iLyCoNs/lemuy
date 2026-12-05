@@ -363,31 +363,32 @@ section {
 
 .brand-full-logo {
   display: block;
-  height: 62px;
+  height: 54px;
   width: auto;
-  max-width: 225px;
+  max-width: 248px;
   object-fit: contain;
   object-position: left center;
-  filter: brightness(1.22) contrast(1.06) drop-shadow(0 2px 8px rgba(0, 0, 0, 0.48));
+  filter: contrast(1.04) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.55));
   transition: transform 0.25s ease, height 0.25s ease, filter 0.25s ease;
 }
 
 .main-header.is-scrolled .brand-full-logo {
-  height: 50px;
+  height: 46px;
+  max-width: 212px;
 }
 
 .brand-logo:hover .brand-full-logo {
   transform: translateY(-1px);
-  filter: brightness(1.28) contrast(1.08) drop-shadow(0 4px 14px rgba(200, 169, 107, 0.38));
+  filter: brightness(1.06) contrast(1.06) drop-shadow(0 4px 14px rgba(232, 207, 160, 0.34));
 }
 
 .footer-brand-logo {
   display: block;
-  height: 64px;
+  height: 60px;
   width: auto;
-  max-width: 220px;
+  max-width: 270px;
   object-fit: contain;
-  filter: brightness(1.16) contrast(1.05) drop-shadow(0 2px 8px rgba(0, 0, 0, 0.4));
+  filter: contrast(1.04) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
 }
 
 .brand-icon {
@@ -3279,11 +3280,12 @@ body.video-modal-active .floating-whatsapp-btn {
     gap: 0.55rem !important;
   }
   .brand-full-logo {
-    height: 50px !important;
-    max-width: min(188px, 100%) !important;
+    height: 44px !important;
+    max-width: min(198px, 100%) !important;
   }
   .main-header.is-scrolled .brand-full-logo {
-    height: 44px !important;
+    height: 39px !important;
+    max-width: min(176px, 100%) !important;
   }
   .header-cta-group {
     display: flex !important;
@@ -7370,6 +7372,14 @@ html.reveal-ready [data-reveal].is-revealed {
   .brand-logo {
     gap: 0.55rem;
   }
+  .brand-full-logo {
+    height: 46px;
+    max-width: 208px;
+  }
+  .main-header.is-scrolled .brand-full-logo {
+    height: 40px;
+    max-width: 182px;
+  }
   .brand-text-name {
     font-size: 0.98rem;
   }
@@ -7453,6 +7463,14 @@ html.reveal-ready [data-reveal].is-revealed {
   }
   .brand-logo {
     gap: 0.45rem !important;
+  }
+  .brand-full-logo {
+    height: 38px !important;
+    max-width: min(176px, 100%) !important;
+  }
+  .main-header.is-scrolled .brand-full-logo {
+    height: 34px !important;
+    max-width: min(158px, 100%) !important;
   }
   .brand-text-name {
     font-size: 0.94rem !important;
