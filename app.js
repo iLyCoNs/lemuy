@@ -20,6 +20,7 @@ function getWhatsAppUrl(text) {
 
 document.addEventListener('DOMContentLoaded', () => {
   initMobileNav();
+  initDeferredHeroVideo();
   initHoverVideos();
   initSmartphoneReel();
   initPropertyTabs();
@@ -70,6 +71,54 @@ function initMobileNav() {
     toggleBtn.classList.remove('is-active');
     drawer.classList.remove('is-open');
     document.body.style.overflow = '';
+  }
+}
+
+/* ==========================================================================
+   1B. VIDEO HERO DIFERIDO (MAXIMA PRIORIDAD A LCP MOVIL)
+   ========================================================================== */
+function initDeferredHeroVideo() {
+  const wrap = document.querySelector('.hero-video-bg-wrap');
+  const video = wrap?.querySelector('.hero-video-bg');
+  const source = video?.querySelector('source[data-src]');
+  if (!wrap || !video || !source) return;
+
+  const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+  if (conn && conn.saveData) return;
+
+  const activateVideo = () => {
+    if (video.dataset.hydrated === '1') return;
+    video.dataset.hydrated = '1';
+    const srcUrl = source.getAttribute('data-src');
+    if (!srcUrl) return;
+    source.setAttribute('src', srcUrl);
+    source.removeAttribute('data-src');
+    video.preload = 'metadata';
+
+    const markPlaying = () => wrap.classList.add('is-video-playing');
+    video.addEventListener('playing', markPlaying, { once: true });
+    video.addEventListener('loadeddata', () => {
+      const p = video.play();
+      if (p && typeof p.catch === 'function') p.catch(() => {});
+    }, { once: true });
+    video.load();
+  };
+
+  const scheduleLoad = () => {
+    const delayMs = window.innerWidth < 768 ? 1600 : 350;
+    window.setTimeout(() => {
+      if ('requestIdleCallback' in window) {
+        window.requestIdleCallback(activateVideo, { timeout: 1500 });
+      } else {
+        activateVideo();
+      }
+    }, delayMs);
+  };
+
+  if (document.readyState === 'complete') {
+    scheduleLoad();
+  } else {
+    window.addEventListener('load', scheduleLoad, { once: true });
   }
 }
 
@@ -353,8 +402,16 @@ function restoreBackgroundVideos() {
   const isMobile = IS_MOBILE_VIDEO_ENV();
   let resumedOneMobileLoop = false;
 
-  items.forEach(({ video, directSrc, childSources, wasPlaying, savedTime }) => {
-    if (!video || !video.isConnected) return;
+  const itemsMeta = items.map((item) => {
+    const { video } = item;
+    if (!video || !video.isConnected) return null;
+    const rect = video.getBoundingClientRect();
+    return { item, rect };
+  });
+
+  itemsMeta.forEach((entry) => {
+    if (!entry) return;
+    const { item: { video, directSrc, childSources, wasPlaying, savedTime }, rect } = entry;
 
     try {
       if (directSrc) video.setAttribute('src', directSrc);
@@ -374,7 +431,6 @@ function restoreBackgroundVideos() {
         video.addEventListener('loadedmetadata', onMeta, { once: true });
       }
 
-      const rect = video.getBoundingClientRect();
       const inViewport = rect.width > 0 && rect.height > 0 && rect.bottom > 0 && rect.top < window.innerHeight;
       let shouldResume = wasPlaying;
 
@@ -1936,7 +1992,7 @@ function initHeaderScrollProgress() {
     }
   }, { passive: true });
 
-  updateProgress();
+  window.requestAnimationFrame(updateProgress);
 }
 
 /* ==========================================================================
@@ -1981,7 +2037,7 @@ function initScrollReveal() {
   const vh = window.innerHeight || 900;
   const observer = new IntersectionObserver((entries, obs) => {
     entries.forEach((entry) => {
-      if (entry.isIntersecting || entry.boundingClientRect.top < window.innerHeight) {
+      if (entry.isIntersecting || entry.boundingClientRect.top < vh) {
         entry.target.classList.add('is-revealed');
         obs.unobserve(entry.target);
       }
@@ -1989,12 +2045,7 @@ function initScrollReveal() {
   }, { threshold: 0.01, rootMargin: '60px 0px 60px 0px' });
 
   targets.forEach(({ el }) => {
-    const rect = el.getBoundingClientRect();
-    if (rect.top < vh * 0.98) {
-      el.classList.add('is-revealed');
-    } else {
-      observer.observe(el);
-    }
+    observer.observe(el);
   });
 }
 

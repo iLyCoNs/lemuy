@@ -14,8 +14,10 @@
   <link rel="alternate" hreflang="x-default" href="https://remansonatural.cl/">
   <link rel="alternate" type="text/plain" title="Remanso Natural LLMs Guide" href="https://remansonatural.cl/llms.txt">
   <link rel="alternate" type="application/rss+xml" title="Remanso Natural — Propiedades y Guías" href="https://remansonatural.cl/feed.xml">
-  <link rel="preload" as="image" href="images/posters/hero_lemuy.jpg" fetchpriority="high">
+  <link rel="preload" as="image" href="images/posters/hero_lemuy_720.webp" media="(max-width: 767px)" fetchpriority="high">
+  <link rel="preload" as="image" href="images/posters/hero_lemuy_1280.webp" media="(min-width: 768px)" fetchpriority="high">
   <link rel="dns-prefetch" href="https://github.com">
+  <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/svg+xml" href="images/remanso-natural-crest.svg?v=34.0">
   <link rel="apple-touch-icon" href="images/remanso-natural-crest.svg?v=34.0">
 
@@ -318,10 +320,11 @@
   <!-- Google Fonts: Cormorant Garamond (Elegancia formal clásica), Cinzel (Arquitectura y distinción), Playfair Display & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"></noscript>
   
   <!-- Hoja de Estilos con Cache Buster -->
-  <link rel="stylesheet" href="styles.css?v=48.0">
+  <link rel="stylesheet" href="styles.min.css?v=49.0">
 
   <!-- Estilos Críticos Responsivos Móviles (Garantía sin caché) -->
   <style>
@@ -710,10 +713,10 @@
     <div class="container navbar">
       <a href="#" class="brand-logo" aria-label="Inicio — Remanso Natural">
         <span class="brand-remanso-stack">
-          <img src="images/logo_remanso.png?v=48.0" alt="Remanso Natural • Propiedades del Sur" class="brand-remanso-layer is-art" width="248" height="55">
-          <img src="images/logo_remanso.png?v=48.0" alt="" aria-hidden="true" class="brand-remanso-layer is-title">
-          <img src="images/logo_remanso.png?v=48.0" alt="" aria-hidden="true" class="brand-remanso-layer is-mid">
-          <img src="images/logo_remanso.png?v=48.0" alt="" aria-hidden="true" class="brand-remanso-layer is-sub">
+          <img src="images/logo_remanso_540.webp?v=49.0" alt="Remanso Natural • Propiedades del Sur" class="brand-remanso-layer is-art" width="248" height="55">
+          <img src="images/logo_remanso_540.webp?v=49.0" alt="" aria-hidden="true" class="brand-remanso-layer is-title">
+          <img src="images/logo_remanso_540.webp?v=49.0" alt="" aria-hidden="true" class="brand-remanso-layer is-mid">
+          <img src="images/logo_remanso_540.webp?v=49.0" alt="" aria-hidden="true" class="brand-remanso-layer is-sub">
         </span>
       </a>
 
@@ -803,8 +806,12 @@
   <!-- Hero Section con Video Aéreo de Fondo -->
   <section class="hero-section">
     <div class="hero-video-bg-wrap">
-      <video class="hero-video-bg" autoplay muted loop playsinline preload="metadata" poster="images/posters/hero_lemuy.jpg">
-        <source src="https://github.com/iLyCoNs/lemuy/releases/download/videos/LEMUY_HORIZONTAL_FINAL.mp4" type="video/mp4">
+      <picture class="hero-video-poster-picture">
+        <source media="(max-width: 767px)" srcset="images/posters/hero_lemuy_720.webp" type="image/webp">
+        <img src="images/posters/hero_lemuy_1280.webp" alt="" class="hero-video-poster-img" width="1280" height="720" fetchpriority="high" decoding="sync">
+      </picture>
+      <video class="hero-video-bg" muted loop playsinline preload="none">
+        <source data-src="https://github.com/iLyCoNs/lemuy/releases/download/videos/LEMUY_HORIZONTAL_FINAL.mp4" type="video/mp4">
       </video>
     </div>
     <div class="hero-overlay"></div>
@@ -1077,7 +1084,7 @@
           <div class="property-preview-media">
             <span class="property-preview-badge">Cabaña &amp; Vertiente</span>
             <span class="property-preview-price-tag">UF 2.900</span>
-            <img src="images/posters/parcela_16_9.jpg" alt="Parcela de 5.200 m² en Isla Lemuy con cabaña renovada frente al mar y vista a la cordillera nevada" loading="lazy">
+            <img src="images/posters/parcela_16_9_card.webp" alt="Parcela de 5.200 m² en Isla Lemuy con cabaña renovada frente al mar y vista a la cordillera nevada" width="720" height="450" loading="lazy" decoding="async">
           </div>
           <div class="property-preview-body">
             <div class="property-preview-header">
@@ -1140,7 +1147,7 @@
           <div class="property-preview-media">
             <span class="property-preview-badge">Casa + 2 Bodegas</span>
             <span class="property-preview-price-tag">UF 7.900</span>
-            <img src="images/posters/fundo5ha_16_9.jpg" alt="Parcela de 5 Hectáreas en Isla Lemuy con casa, 2 bodegas, APR y praderas" loading="lazy">
+            <img src="images/posters/fundo5ha_16_9_card.webp" alt="Parcela de 5 Hectáreas en Isla Lemuy con casa, 2 bodegas, APR y praderas" width="720" height="450" loading="lazy" decoding="async">
           </div>
           <div class="property-preview-body">
             <div class="property-preview-header">
@@ -1203,7 +1210,7 @@
           <div class="property-preview-media">
             <span class="property-preview-badge" style="background: rgba(207, 168, 89, 0.95); color: #070b09; font-weight: 800;">410m Borde de Playa</span>
             <span class="property-preview-price-tag">UF 8.900</span>
-            <img src="images/taucolon/01_bahia_playa.jpg" alt="Parcela Isla Taucolón de 15,93 Has con 410 metros de playa" loading="lazy">
+            <img src="images/posters/taucolon_card.webp" alt="Parcela Isla Taucolón de 15,93 Has con 410 metros de playa" width="720" height="450" loading="lazy" decoding="async">
           </div>
           <div class="property-preview-body">
             <div class="property-preview-header">
@@ -1266,7 +1273,7 @@
           <div class="property-preview-media">
             <span class="property-preview-badge" style="background: rgba(11, 21, 16, 0.94); border: 1px solid rgba(200, 169, 107, 0.48); color: #E8CFA0; font-weight: 800;">Orillas Río Toltén</span>
             <span class="property-preview-price-tag">UF 7.770</span>
-            <img src="images/villarrica/01_vista_panoramica_rio_lago_volcan.jpg" alt="Departamento a orillas del río Toltén en Villarrica con vista al río, lago y volcán" loading="lazy">
+            <img src="images/posters/villarrica_card.webp" alt="Departamento a orillas del río Toltén en Villarrica con vista al río, lago y volcán" width="720" height="450" loading="lazy" decoding="async">
           </div>
           <div class="property-preview-body">
             <div class="property-preview-header">
@@ -1581,10 +1588,10 @@
         <div class="footer-col">
           <a href="#" class="footer-brand-lockup brand-logo" aria-label="Remanso Natural" style="margin-bottom: 0.9rem;">
             <span class="brand-remanso-stack is-footer">
-          <img src="images/logo_remanso.png?v=48.0" alt="Remanso Natural • Propiedades del Sur" class="brand-remanso-layer is-art" width="270" height="61">
-          <img src="images/logo_remanso.png?v=48.0" alt="" aria-hidden="true" class="brand-remanso-layer is-title">
-          <img src="images/logo_remanso.png?v=48.0" alt="" aria-hidden="true" class="brand-remanso-layer is-mid">
-          <img src="images/logo_remanso.png?v=48.0" alt="" aria-hidden="true" class="brand-remanso-layer is-sub">
+          <img src="images/logo_remanso_540.webp?v=49.0" alt="Remanso Natural • Propiedades del Sur" class="brand-remanso-layer is-art" width="270" height="61">
+          <img src="images/logo_remanso_540.webp?v=49.0" alt="" aria-hidden="true" class="brand-remanso-layer is-title">
+          <img src="images/logo_remanso_540.webp?v=49.0" alt="" aria-hidden="true" class="brand-remanso-layer is-mid">
+          <img src="images/logo_remanso_540.webp?v=49.0" alt="" aria-hidden="true" class="brand-remanso-layer is-sub">
         </span>
           </a>
           <p style="color: #9cb1a2; font-size: 0.95rem; line-height: 1.7;">
@@ -1679,7 +1686,7 @@
         <video class="modal-video-element" controls playsinline></video>
         
         <!-- Video Incrustado de YouTube en 4K -->
-        <iframe class="modal-iframe-element" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        <iframe class="modal-iframe-element" src="about:blank" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       </div>
       
       <div class="modal-video-footer">
@@ -1712,7 +1719,7 @@
         <button type="button" class="prop-gallery-arrow prev" id="photoModalPrev" aria-label="Foto anterior">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
         </button>
-        <img id="photoModalImg" class="photo-lightbox-img" src="" alt="Foto del terreno en Isla Taucolón">
+        <img id="photoModalImg" class="photo-lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Foto del terreno en Isla Taucolón">
         <button type="button" class="prop-gallery-arrow next" id="photoModalNext" aria-label="Foto siguiente">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
         </button>
@@ -1724,6 +1731,6 @@
   </div>
 
   <!-- Scripts -->
-  <script src="app.js?v=43.0" defer></script>
+  <script src="app.min.js?v=49.0" defer></script>
 </body>
 </html>
