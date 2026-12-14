@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://remansonatural.cl/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <video:video>
@@ -39,7 +39,7 @@
 
   <url>
     <loc>https://remansonatural.cl/parcela-5000m2.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <video:video>
@@ -104,7 +104,7 @@
 
   <url>
     <loc>https://remansonatural.cl/fundo-5-hectareas.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <video:video>
@@ -165,7 +165,7 @@
 
   <url>
     <loc>https://remansonatural.cl/fundo-taucolon-15ha.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <video:video>
@@ -238,7 +238,7 @@
 
   <url>
     <loc>https://remansonatural.cl/departamento-villarrica.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <video:video>
@@ -307,12 +307,34 @@
 
   <url>
     <loc>https://remansonatural.cl/guia-comprar-parcela-chiloe-rol-propio.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://remansonatural.cl/images/posters/hero_lemuy.jpg</image:loc>
       <image:title>Guía para Comprar Parcela en Chiloé, Isla Lemuy y Puqueldón con Rol Propio</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://remansonatural.cl/precios-terrenos-parcelas-chiloe-isla-lemuy.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/posters/hero_lemuy.jpg</image:loc>
+      <image:title>Precios de Terrenos y Parcelas en Chiloé, Isla Lemuy y Puqueldón 2026</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://remansonatural.cl/invertir-terreno-propiedad-villarrica-rio-tolten.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://remansonatural.cl/images/villarrica/01_vista_panoramica_rio_lago_volcan.jpg</image:loc>
+      <image:title>Terreno en Villarrica 2026 vs. Departamento a Orillas del Río Toltén en Condominio Parque La Ribera</image:title>
     </image:image>
   </url>
 </urlset>

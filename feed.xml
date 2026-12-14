@@ -5,7 +5,7 @@
     <link>https://remansonatural.cl/</link>
     <description>Portafolio oficial de venta directa sin comisión de corretaje: parcelas con Rol Propio SII en Puqueldón, Isla Lemuy e Isla Taucolón (Chiloé) y departamento en Condominio La Ribera, Villarrica. Teléfono y WhatsApp directo: +56 9 9719 4001.</description>
     <language>es-CL</language>
-    <lastBuildDate>Thu, 03 Dec 2026 17:10:00 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:30:00 -0300</lastBuildDate>
     <atom:link href="https://remansonatural.cl/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
@@ -51,6 +51,24 @@
       <pubDate>Thu, 03 Dec 2026 17:10:00 -0300</pubDate>
       <description>Checklist legal SII, SAG DL 3516, CBR Castro, agua APR/vertiente y ahorro del 2% + IVA comprando parcelas directo con el propietario en Chiloé.</description>
       <enclosure url="https://remansonatural.cl/images/posters/hero_lemuy.jpg" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>Terreno en Chiloé 2026: Precios Reales en Isla Lemuy, Puqueldón y Taucolón</title>
+      <link>https://remansonatural.cl/precios-terrenos-parcelas-chiloe-isla-lemuy.html</link>
+      <guid isPermaLink="true">https://remansonatural.cl/precios-terrenos-parcelas-chiloe-isla-lemuy.html</guid>
+      <pubDate>Mon, 14 Dec 2026 19:30:00 -0300</pubDate>
+      <description>Análisis 2026 de precios de terrenos y parcelas en Chiloé (Isla Lemuy, Puqueldón, Lincay, Aldachildo, Puchilco y Taucolón) con tabla UF/CLP, calculador de valor por m² y venta directa 0% comisión.</description>
+      <enclosure url="https://remansonatural.cl/images/posters/hero_lemuy.jpg" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>Terreno en Villarrica 2026: Comparativa Real vs. Propiedad Lista a Orillas del Río Toltén</title>
+      <link>https://remansonatural.cl/invertir-terreno-propiedad-villarrica-rio-tolten.html</link>
+      <guid isPermaLink="true">https://remansonatural.cl/invertir-terreno-propiedad-villarrica-rio-tolten.html</guid>
+      <pubDate>Mon, 14 Dec 2026 19:30:00 -0300</pubDate>
+      <description>Simulador financiero 2026: compara cuánto cuesta comprar terreno y construir en Villarrica frente a un departamento consolidado de 113 m² en Condominio Parque La Ribera con muelle privado al río Toltén (UF 7.770, 0% comisión).</description>
+      <enclosure url="https://remansonatural.cl/images/villarrica/01_vista_panoramica_rio_lago_volcan.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
